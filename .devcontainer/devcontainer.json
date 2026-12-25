@@ -1,0 +1,7 @@
+{
+  "name": "otonom-engel-asistani",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "root"
+}

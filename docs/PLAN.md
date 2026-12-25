@@ -9,8 +9,8 @@ Build an offline-first, single-device autonomous obstacle detection and guidance
 Keep responsibilities in these layers:
 
 - `lib/core/`: pure Dart safety logic and data handling; no Flutter, camera, plugin, or AI imports.
-- `lib/sensors/`: camera and IMU input.
-- `lib/vision/`: swappable vision adapter and model inference.
+- `lib/sensors/`: IMU/pitch input only.
+- `lib/vision/`: camera input, swappable vision adapter, and model inference.
 - `lib/feedback/`: speech and other user feedback.
 - `lib/logging/`: telemetry and CSV export.
 - `lib/ui/`: configuration, live status, errors, and telemetry display.
